@@ -4,6 +4,7 @@ My suggestion is to head over to Green Acres while learning how to use this spaw
 Once you've reached the spot you wish to use, add a spawner, type [add xmlspawner and click where you want to place the spawner. You should now see this on the ground where you clicked.
 
 Next, Double click on the spawner. (The thing in the picture above). This will bring up the main Spawner gump.
+![](https://github.com/DragonSlayer62/uopictures/blob/main/xml1.png)
 
 Now we want to name our spawner. In the first textbox where it says spawner, delete the text and type in Walkthrough. then click the buton to save the changes you made to the name.
 
