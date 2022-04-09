@@ -1,5 +1,7 @@
 Lesson 1: A basic Item.
+
 Lesson 2: The C# UO Emulator Docs.
+
 Lesson 3: Range checking in both distance and time.
 
 READ THIS FIRST: Support questions or non productive comments posted in this thread will be deleted without acknowledgement. We here at Servuox will be glad to help you but you must post your questions in a new thread. If you would like to expand on this tutorial with a new feature or lesson, I welcome your input. (A note to the experts reading this, I realize a lot is glossed over or left out entirely. Keep in mind the target audience.)
