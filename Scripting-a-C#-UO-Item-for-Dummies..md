@@ -16,9 +16,8 @@ C# Ultima Online Emulators has two base Classes which we as scripters can build 
 
 I will introduce one more C# concept as we get started on our script. Namespaces. The concept of namespaces is how C# organizes Classes and other program components. A namespace is a set of related Classes. A namespace may also contain other namespaces. When you make a reference to another Class you must include in your reference the namespace that Class exists within, unless the two share the same namespace. You may complete this reference one of two ways; by explicitly stating the namespace as part of the name of the Class, or by use of the using directive at the beginning of your script. For C# and .NET arguably the most important namespace is called System, for C# Ultima Online Emulators it is Server. Therefore most C# Ultima Online Emulators scripts start out with
 
-`using System;`
-
-`using Server;`
+```using System;
+using Server;```
 
  Including those directives (a directive is an instruction to the compiler) allows us free use of any Classes in those namespaces. Next we must identify the namespace our Class exists within, in this case it will be "`Server.Items`".
 
